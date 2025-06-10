@@ -1,1 +1,1 @@
-Welcome to the Quake3-iOS wiki!
+## [See Configuration Examples](https://github.com/rebelancap/Quake3-iOS/wiki/Configuration-Files-Examples)
