@@ -2,10 +2,10 @@
 
 ```
 // Servers
-sv_master1 "master.ioquake3.org:27950"
-sv_master2 "master0.excessiveplus.net:27950"
-sv_master3 "dpmaster.deathmask.net:27950"
-sv_master4 "master.maverickservers.com:27950"
+seta sv_master1 "master.ioquake3.org:27950"
+seta sv_master2 "master0.excessiveplus.net:27950"
+seta sv_master3 "dpmaster.deathmask.net:27950"
+seta sv_master4 "master.maverickservers.com:27950"
 
 // Vanilla Quake 3 Controller Bindings
 // Button bindings
@@ -37,18 +37,20 @@ seta joy_leftThumbstickButton_bind "+speed"  // Walk
 seta joy_rightThumbstickButton_bind "centerview" // Center view
 
 // Gameplay settings
+seta name "rebelancap"                       // Player name
 seta cl_run "1"                              // Always run
+seta sensitivity 5                           // My preferred sensitivity
 ```
 
 ### autoexec.cfg - q3ut4 (Urban Terror)
 
 ```
 // Servers
-set sv_master1 "master.urbanterror.info:27900"
-set sv_master2 "master2.urbanterror.info:27900"
-set sv_master3 "master3.urbanterror.info:27900"
-set sv_master4 ""
-set sv_master5 ""
+seta sv_master1 "master.urbanterror.info:27900"
+seta sv_master2 "master2.urbanterror.info:27900"
+seta sv_master3 "master3.urbanterror.info:27900"
+seta sv_master4 ""
+seta sv_master5 ""
 
 // Urban Terror Controller Bindings
 // Button bindings
@@ -81,7 +83,9 @@ seta joy_buttonOptions_bind "+scores"        // Show Scores
 seta joy_buttonMenu_bind "togglemenu"        // Escape/Menu
 
 // Other settings
+seta name "rebelancap"                       // Player name
 seta cl_run "1"                              // Always run
+seta sensitivity 5                           // default
 
 // Zoom Handling
 // Manual zoom sensitivity control
