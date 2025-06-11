@@ -13,29 +13,21 @@
 - Enter: `https://github.com/rebelancap/Quake3-iOS`
 - Choose a location and clone
 
-**2. Add Game Files**
-- In Xcode, select the **Quake3-iOS** target
-- Go to **Build Phases** tab
-- Expand **Copy Bundle Resources**
-- Click the **+** button at the bottom
-- Select **Add Other...**
-- Browse to your `baseq3` folder (contains game files like pak0.pk3)
-- Select the folder and click **Add**
-- Choose **Create folder references** (important!)
-- Click **Finish**
-
-**3. Configure Signing**
+**2. Configure Signing**
 - Select the **Quake3-iOS** target
 - Go to **Signing & Capabilities** tab
 - Change **Team** to your Apple Developer account
 - Change **Bundle Identifier** to something unique (e.g., `com.yourname.quake3ios`)
 
-**4. Build and Run**
+**3. Build and Run**
 - Connect your iOS device
 - Select your device from the scheme dropdown (top left)
-- Click the **Play** button or press **Cmd+R**
+- Click the **Play** button or press **Cmd+R** (the app will remind you need to place the baseq3 files)
+
+**4. Add baseq3 folder
+- Use Files app or macOS Finder to copy baseq3 (and other mods) to the Quake III Arena Folder
 
 ## Notes
 - You'll need legitimate Quake 3 Arena game files
-- First build may take several minutes
 - Make sure your device is trusted for development (Settings → General → VPN & Device Management)
+- Checkout [example configuration files](https://github.com/rebelancap/Quake3-iOS/wiki/Configuration-Files-Examples) and customize to your liking
