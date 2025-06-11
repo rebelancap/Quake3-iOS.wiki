@@ -38,11 +38,14 @@
 - Restart your device when prompted
 - After restart, confirm you want to turn on Developer Mode
 
+**7. Add Quake 3 Game Files
+- Use Files app or macOS Finder to copy baseq3 folder or other mods
+
 ## Important Notes
 - Apps signed with free Apple Developer accounts expire after 7 days
 - You'll need to re-install the app when it expires
 - Paid Apple Developer accounts have 1-year signing
-- Some features may not work compared to App Store versions
+- Checkout [example configuration files](https://github.com/rebelancap/Quake3-iOS/wiki/Configuration-Files-Examples) and potential [iOS Shortcuts](https://github.com/rebelancap/Quake3-iOS/wiki/iOS-Shortcuts) and customize to your liking
 
 ## Troubleshooting
 - **"Untrusted Developer"**: Make sure you completed step 5
