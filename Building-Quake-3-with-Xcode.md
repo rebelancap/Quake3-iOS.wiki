@@ -30,4 +30,4 @@
 ## Notes
 - You'll need legitimate Quake 3 Arena game files
 - Make sure your device is trusted for development (Settings → General → VPN & Device Management)
-- Checkout [example configuration files](https://github.com/rebelancap/Quake3-iOS/wiki/Configuration-Files-Examples) and customize to your liking
+- Checkout [example configuration files](https://github.com/rebelancap/Quake3-iOS/wiki/Configuration-Files-Examples) and potential [iOS Shortcuts](https://github.com/rebelancap/Quake3-iOS/wiki/iOS-Shortcuts) and customize to your liking
